@@ -1,0 +1,147 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2946 >>
+stream
+BT
+/F2 14 Tf
+1 0 0 1 50 800 Tm (POKHARA UNIVERSITY) Tj
+/F2 11 Tf
+1 0 0 1 50 778 Tm (Faculty of Science and Technology) Tj
+/F1 10 Tf
+1 0 0 1 50 762 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 746 Tm (Level: Bachelor                                            Semester: IV) Tj
+/F1 10 Tf
+1 0 0 1 50 730 Tm (Programme: Bachelor of Computer Application \(BCA\)) Tj
+/F1 10 Tf
+1 0 0 1 50 714 Tm (Course Code: CMP 248                         Course Title: Server Side Scripting \(PHP\)) Tj
+/F1 10 Tf
+1 0 0 1 50 698 Tm () Tj
+/F2 11 Tf
+1 0 0 1 50 682 Tm (Full Marks: 100        Pass Marks: 35        Time: 3 hrs.) Tj
+/F1 10 Tf
+1 0 0 1 50 666 Tm () Tj
+/F1 9 Tf
+1 0 0 1 50 650 Tm (Candidates are required to give their answers in their own words as far as practicable.) Tj
+/F1 9 Tf
+1 0 0 1 50 634 Tm (The figures in the margin indicate full marks.) Tj
+/F1 10 Tf
+1 0 0 1 50 618 Tm () Tj
+/F2 11 Tf
+1 0 0 1 50 602 Tm (Section A: Attempt all questions.  [5 x 2 = 10]) Tj
+/F1 10 Tf
+1 0 0 1 50 586 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 570 Tm (1. What is PHP?) Tj
+/F1 10 Tf
+1 0 0 1 50 554 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 538 Tm (2. Differentiate include and require.) Tj
+/F1 10 Tf
+1 0 0 1 50 522 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 506 Tm (3. What is $_POST used for?) Tj
+/F1 10 Tf
+1 0 0 1 50 490 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 474 Tm (4. What is a session in PHP?) Tj
+/F1 10 Tf
+1 0 0 1 50 458 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 442 Tm (5. Why should passwords be hashed?) Tj
+/F1 10 Tf
+1 0 0 1 50 426 Tm () Tj
+/F2 11 Tf
+1 0 0 1 50 410 Tm (Section B: Attempt any six questions.  [6 x 5 = 30]) Tj
+/F1 10 Tf
+1 0 0 1 50 394 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 378 Tm (6. Explain the request lifecycle of a PHP page on Apache.) Tj
+/F1 10 Tf
+1 0 0 1 50 362 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 346 Tm (7. Write PHP code to check if an email field is empty.) Tj
+/F1 10 Tf
+1 0 0 1 50 330 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 314 Tm (8. How do you connect PHP to MySQL using PDO?) Tj
+/F1 10 Tf
+1 0 0 1 50 298 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 282 Tm (9. Explain prepared statements and SQL injection prevention.) Tj
+/F1 10 Tf
+1 0 0 1 50 266 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 250 Tm (10. Write PHP to store login user_id in a session.) Tj
+/F1 10 Tf
+1 0 0 1 50 234 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 218 Tm (11. Differentiate GET and POST in PHP forms.) Tj
+/F1 10 Tf
+1 0 0 1 50 202 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 186 Tm (12. What is password_verify\(\)? Give a short usage example.) Tj
+/F1 10 Tf
+1 0 0 1 50 170 Tm () Tj
+/F2 11 Tf
+1 0 0 1 50 154 Tm (Section C: Attempt any two questions.  [2 x 10 = 20]) Tj
+/F1 10 Tf
+1 0 0 1 50 138 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 122 Tm (13. Design and explain a PHP login system with role-based redirection \(admin/teacher/student\).) Tj
+/F1 10 Tf
+1 0 0 1 50 106 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 90 Tm (14. Write PHP logic for file upload with type and size validation.) Tj
+/F1 10 Tf
+1 0 0 1 50 74 Tm () Tj
+/F1 10 Tf
+1 0 0 1 50 58 Tm (15. Discuss error handling and security practices in PHP web applications.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 5 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 93 >>
+stream
+BT
+/F1 10 Tf
+1 0 0 1 50 800 Tm () Tj
+/F2 11 Tf
+1 0 0 1 50 784 Tm (*** Best of Luck ***) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000003264 00000 n 
+0000003400 00000 n 
+0000003543 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+3679
+%%EOF

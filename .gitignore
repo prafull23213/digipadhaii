@@ -1,0 +1,12 @@
+﻿# Local / runtime
+uploads/materials/*
+!uploads/materials/.gitkeep
+!uploads/materials/.htaccess
+!uploads/materials/index.php
+uploads/submissions/*
+!uploads/submissions/.gitkeep
+!uploads/submissions/.htaccess
+!uploads/submissions/index.php
+# Keep sample practice PDFs tracked
+.env
+*.log

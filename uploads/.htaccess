@@ -1,0 +1,2 @@
+# Block direct public access — use download.php instead
+Require all denied
